@@ -25,7 +25,10 @@ ArrayList는 기본적으로 list의 자료구조를 상속한다. 앞서 링크
 ArrayList의 선언은 다음과 같이 할 수 있다.
 
 `ArrayList arr_list = new ArrayList();`
+
 `ArrayList<Integer> arr_list = new ArrayList<Integer>();`
+
 `ArrayList arr_list = new ArrayList( 5 );`
+
 
 가장 많이 사용하는 construct 방법은 두번째 방법이다. 이 경우 어떤 data type을 처리할지 명확해 지기 때문에 자료 타입을 잘못 사용해서 발생하는 에러를 미리 방지할 수 있다. 마지막 방법은 일반 array 구조와 같이 initialize 단계에서 몇개의 element를 받을지 예상하는 방법이다. 하지만 이 경우에도 size가 5를 넘더라도 ArrayList는 dynamic하게 메모리를 늘려 에러가 발생하지 않는다. 그렇기 때문에 어느정도 메모리를 사용할지 예상이 되는 경우 마지막 방식을 사용함으로 메모리 활용을 효율적으로 할 수 있다. 

@@ -1,14 +1,16 @@
-# 1. ArrayLsit 
+# 1. ArrayL냐t 
 
 Java에서 기본적으로 제공되는 util 패키지에는 코딩에서 툴로 이용할 수 있는 강력한 클라스들이 존재한다.
 
-그 중 ArrayList 클라스는 우리가 일반적으로 알고 있는 array를 활용한 여러 implement들을 간단하고
+그 중 ArrayList 클라스는 우리가 일반적으로 알고 있는 array를 활용한 
 
-효율적으로 사용할 수 있게 해준다. 
+여러 implement들을 간단하고 효율적으로 사용할 수 있게 해준다. 
 
 API 사용기의 처음으로 이 ArrayList 클라스를 고른 것은 그만큼 내가 많이 사용하는 것이기 때문이다.
 
-그렇다면 ArrayList의 어떠한 method들이 사용하기 좋으며 또 어떤 클라스와 함께 사용하면 좋을지 알아보자.
+그렇다면 ArrayList의 어떠한 method들이 사용하기 좋으며 
+
+또 어떤 클라스와 함께 사용하면 좋을지 알아보자.
 
 ( java.util.ArrayList docs: https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html )
 

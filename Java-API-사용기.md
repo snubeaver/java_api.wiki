@@ -41,9 +41,10 @@ object로 뱉어내기 때문에 사용하기 전 별도의 casting이 필요하
 
 
 ArrayList의 선언은 다음과 같이 할 수 있다.
-`ArrayList arr_list = new ArrayList();
- ArrayList<Integer> arr_list = new ArrayList<Integer>();
- ArrayList arr_list = new ArrayList( 5 );`
+
+`ArrayList arr_list = new ArrayList();`
+`ArrayList<Integer> arr_list = new ArrayList<Integer>();`
+`ArrayList arr_list = new ArrayList( 5 );`
 
 가장 많이 사용하는 construct 방법은 두번째 방법이다. 이 경우 어떤 data type을 처리할지 명확해 지기 때문에
 
